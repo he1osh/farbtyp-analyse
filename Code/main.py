@@ -15,7 +15,7 @@ app = FastAPI(
     title="Farbtyp-Analyse – Style-Assistent",
     description="Bestimmt aus Haarfarbe, Augenfarbe, Hautunterton und Schmuckpräferenz "
                 "den Farbtyp (Frühling/Sommer/Herbst/Winter) inkl. Farbpalette mit Farbcodes.",
-    version="1.0.0",
+    version="1.1.0",
 )
 
 
